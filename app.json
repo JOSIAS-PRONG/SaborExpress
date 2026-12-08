@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "SaborExpress",
+    "slug": "SaborExpress",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Usamos a câmera para fotos de produtos e comprovantes de entrega.",
+        "NSLocationWhenInUseUsageDescription": "Usamos sua localização para calcular a taxa de entrega."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E63946",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Usamos sua localização para calcular a taxa de entrega."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Usamos a câmera para fotos de produtos, perfil e comprovantes de entrega."
+        }
+      ]
+    ]
+  }
+}
